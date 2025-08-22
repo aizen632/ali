@@ -1,0 +1,1 @@
+print("mon nom est ali")
